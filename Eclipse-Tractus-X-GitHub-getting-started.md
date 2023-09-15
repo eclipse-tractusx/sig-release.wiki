@@ -51,8 +51,16 @@ some suggestion:
 
 ## How to Plan a Bug / Feature for a Release
 
-1. Create a new Issue in the [sig-release](https://github.com/eclipse-tractusx/sig-release/issues/new/choose) repository
+1. Create a new Issue in the [sig-release](https://github.com/eclipse-tractusx/sig-release/issues/new/choose) repository and fill out the needed information within the template
+
+![image](https://github.com/eclipse-tractusx/sig-release/assets/121097161/cb01f82b-8e08-45a3-b8ec-a31534edfd15)
+
 2. Follow the README.MD in the [sig-release](https://github.com/eclipse-tractusx/sig-release#the-planning-and-roadmap-process) repository
+3. The correct lables for the related product and flagging will be done in the communication round with project leads
+
+Every Release planning will be kicked off by two public alignment sessions. The dates and further details will be shared via [tractusx-dev](https://accounts.eclipse.org/mailing-list/tractusx-dev) mailing list. Issues or bug reports, that should be discussed in these meetings, have to be opened prior to the meeting via our [issue templates](https://github.com/eclipse-tractusx/sig-project-management/issues/new/choose).
+
+4. You will find the status and grouping for the requested Feature or Bug on the [Release Planning Board](https://github.com/orgs/eclipse-tractusx/projects/26)
 
 ## Contact us
 
