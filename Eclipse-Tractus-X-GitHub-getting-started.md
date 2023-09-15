@@ -51,7 +51,7 @@ some suggestion:
 
 ## How to Plan a Bug / Feature for a Release
 
-1. Create a new Issue in the [sig-release](https://github.com/eclipse-tractusx/sig-release/issues/new/choose) repository and fill out the needed information within the template
+1. Create a new Issue in the [sig-release](https://github.com/eclipse-tractusx/sig-release/issues/new/choose) repository and fill out the needed information within the template e.g [Feature Template](https://github.com/eclipse-tractusx/sig-release/issues/new?assignees=&labels=&projects=&template=feature_template.md)
 
 ![image](https://github.com/eclipse-tractusx/sig-release/assets/121097161/cb01f82b-8e08-45a3-b8ec-a31534edfd15)
 
