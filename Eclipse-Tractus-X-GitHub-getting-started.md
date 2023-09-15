@@ -1,5 +1,7 @@
 # Welcome to Eclipse Tractus-X GitHub Organisation
 
+<img src="https://octodex.github.com/images/manufacturetocat.png"  width="300" height="300">
+
 ## Getting Started
 1. Create a GitHub Account - If you don't have a GitHub account, you can create one for free at [GitHub Join Link](https://github.com/join)
 2. Create an Eclipse Foundation Account - If you don't have an Eclipse Foundation account, you can create one for free at [Join Link](https://accounts.eclipse.org/user/register)
