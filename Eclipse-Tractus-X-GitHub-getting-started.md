@@ -5,8 +5,9 @@
 ## Getting Started
 1. Create a GitHub Account - If you don't have a GitHub account, you can create one for free at [GitHub Join Link](https://github.com/join)
 2. Create an Eclipse Foundation Account - If you don't have an Eclipse Foundation account, you can create one for free at [Join Link](https://accounts.eclipse.org/user/register)
-3. Follow the Guidelines form Eclipse Foundation https://eclipse-tractusx.github.io/docs/oss/getting-started
+3. Follow the Guidelines form [Eclipse Foundation](https://eclipse-tractusx.github.io/docs/oss/getting-started)
 4. Request any Committer to add you to the Eclipse Tractus-X GitHub Organisation as a Contributor
+5. To get in contact with the Eclipse Tractus-X Community you can use this [Guide](https://eclipse-tractusx.github.io/community)
 
 ## Eclipse Tractus-X GitHub Planning Repository
 
