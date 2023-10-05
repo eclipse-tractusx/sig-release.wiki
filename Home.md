@@ -1,3 +1,4 @@
 Welcome to the sig-release wiki!
 
-- [how to getting started](https://github.com/eclipse-tractusx/sig-release/wiki/Eclipse-Tractus-X-GitHub-getting-started)
+- [How to getting started](https://github.com/eclipse-tractusx/sig-release/wiki/Eclipse-Tractus-X-GitHub-getting-started)
+- [Planning-CX-ART-Consortia](https://github.com/eclipse-tractusx/sig-release/wiki/PI11-Planning-CX-ART-Consortia)
