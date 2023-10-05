@@ -35,7 +35,7 @@ Labeling:
 * Release Planning Board will be used from Github [CX ART PI11 Planning Board](https://github.com/orgs/eclipse-tractusx/projects/26/views/16)
 
 * Finally attach all related UserStories/Taks that have been planned fot that feature and PI
-* label critical issues("open_decision")
+* Marker label for issues that need special focus during planning("open_decision")
 * Set the target Release milestone
 
 #### Lifetime
