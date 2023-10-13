@@ -8,6 +8,7 @@
 3. Follow the Guidelines form [Eclipse Foundation](https://eclipse-tractusx.github.io/docs/oss/getting-started)
 4. Request [any Committer](https://projects.eclipse.org/projects/automotive.tractusx/who) to add you to the Eclipse Tractus-X GitHub Organisation as a Contributor
 5. To get in contact with the Eclipse Tractus-X Community you can use this [Guide](https://eclipse-tractusx.github.io/community)
+6. Acept the GitHub Organisation Invitation by the Eclipse Foundation.
 
 ## Eclipse Tractus-X GitHub Planning Repository
 
